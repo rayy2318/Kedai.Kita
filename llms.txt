@@ -1,0 +1,4 @@
+# Kedai Kita — Sajian Favoritmu
+
+> URL: https://kedaikita.mywbst.workers.dev/
+> Website bisnis makanan & minuman (F&B) yang menampilkan identitas brand, daftar menu lengkap, dan kemudahan akses informasi pelanggan.
